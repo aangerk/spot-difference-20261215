@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twinlight Atelier — a spot-the-difference game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #12202f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh;
+         font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; border-radius: 10px;
+           box-shadow: 0 18px 60px rgba(0,0,0,0.55); cursor: crosshair; touch-action: none; }
+  p { color: #9db8c8; text-align: center; font-size: 14px; margin: 10px 0 14px; }
+  b { color: #ffe2a0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p><b>Twinlight Atelier</b> — click every spot where the twin picture differs from the
+     original, on either picture. <b>Arrows + Enter</b> also play · <b>H</b> hint ·
+     <b>P</b> pause · <b>M</b> mute · <b>R</b> restart. An original game, drawn and
+     synthesized in code; plays offline.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
